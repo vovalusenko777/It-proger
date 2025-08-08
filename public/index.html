@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Создание веб сайта</title>
+    <link rel="stylesheet" href="css/main.min.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header__inner">
+        <div class="logo">
+          <img src="img/logo.jpg" alt="" class="logo-img" />
+          <div class="logo-text">
+            <h1>itProger</h1>
+            <p class="logo-p"><b>Blog</b></p>
+          </div>
+        </div>
+        <input
+          id="headerInput"
+          onclick="openSearch()"
+          type="text"
+          placeholder="Поиск"
+        />
+        <div id="search">
+          <div id="search__inner">
+            <h3 id="search__title">Форма поиска</h3>
+            <div class="search__input-wrapper">
+              <input type="text" id="search__input" />
+              <button class="search__close">
+                <img src="./img/close.svg" />
+              </button>
+            </div>
+            <div>
+              <button onclick="closeSearch()" type="submit" id="search__btn">
+                Закрить
+              </button>
+            </div>
+          </div>
+        </div>
+        <ul>
+          <li>
+            <button>Главная</button>
+          </li>
+          <li><button>Статьи</button></li>
+          <li><button>Контакты</button></li>
+        </ul>
+      </div>
+    </header>
+    <main>
+      <div class="main-blog">
+        <div class="main-text">
+          <p class="h-text">
+            3 основные сфери<br />
+            применения языка <br />Python
+          </p>
+          <p class="p-text">
+            До начала активного изучения любого языка<br />
+            программирования правильно было бы задуматься о сферах<br />
+            его применения. Мы расскажем про 3 самые популярные<br />
+            сферы применения языка Python.
+          </p>
+          <a href="#" class="main-link">Читать далее</a>
+        </div>
+        <img class="mozila-img" src="img/mozila.jpg" />
+      </div>
+      <div class="blog">
+        <div class="news">
+          <h2 class="title">Новости</h2>
+          <ul id="news-list" class="news-list">
+            <li class="news-item">
+              <img src="img/1.jpg" class="news-img" />
+              <div class="news-item__wrapper">
+                <h3 class="news-title">
+                  Сравнение движков: Unreal Engine 4 против Unity 5
+                </h3>
+                <p class="news-text">
+                  Выбрать движок дело не простое, а особенно когда оба очень
+                  хороши. В статье мы проведем сравнение двух программ и выясним
+                  какой движок использовать именно Вам!
+                </p>
+                <a href="#" class="news-link">Читать далее</a>
+              </div>
+            </li>
+            <li class="news-item">
+              <img src="img/2.jpg" class="news-img" />
+              <div class="news-item__wrapper">
+                <h3 class="news-title">
+                  7 девушек айтишниц из фильмов и сериалов
+                </h3>
+                <p class="news-text">
+                  Много ли вы знаете фильмов и сериалов, где главные персонажы
+                  это девушки программисты? Мы подобрали 7 фильмов с такой
+                  концепцией.
+                </p>
+                <a href="#" class="news-link">Читать далее</a>
+              </div>
+            </li>
+            <li class="news-item">
+              <img src="img/3.jpg" class="news-img" />
+              <div class="news-item__wrapper">
+                <h3 class="news-title">
+                  11 полезных инструментов для веб-разработчика
+                </h3>
+                <p class="news-text">
+                  Разработчики постоянно пытаются сделать свою жизнь проще или
+                  расширить собственные возможности. Мы погооговили 11
+                </p>
+                <a href="#" class="news-link">Читать далее</a>
+              </div>
+            </li>
+            <li class="news-item">
+              <img src="img/4.jpg" class="news-img" />
+              <div class="news-item__wrapper">
+                <h3 class="news-title">
+                  Что такое Deep Learning? Как работает глубокое обучение?
+                </h3>
+                <p class="news-text">
+                  Как работает глубокое обучение и что оно из себя представляет?
+                  в ходе статьи мы расскажем про Deep Learing и разберемся с его
+                </p>
+                <a href="#" class="news-link">Читать далее</a>
+              </div>
+            </li>
+          </ul>
+          <center>
+            <button id="loadMoreButton">Подгрузить больше</button>
+          </center>
+        </div>
+        <div class="preview">
+          <h2 class="title">Анонсы</h2>
+          <p class="subtitle">
+            Etiam porta sem malesuada magna mollis euismod. Cras mattis
+            consectetur purus sit amet fermentum. Aenean lacinia bibendum nulla
+            sed consectetur.
+          </p>
+          <div class="preview-item">
+            <div class="preview-item__inner">
+              <img src="./img/5.jpeg" alt="preview image" class="preview-img" />
+              <p class="preview-text">
+                Etiam porta sem malesuada magna mollis euismod. Cras mattis
+                consectetur purus sit amet fermentum. Aenean lacinia bibendum
+                nulla sed consectetur.
+              </p>
+              <div class="preview-link__wrapper">
+                <a href="#" class="preview-link"> Читать далее </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <h4><b>Все права защищены ©</b></h4>
+    </footer>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
